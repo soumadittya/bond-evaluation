@@ -44,7 +44,7 @@ Follow this order for every search and every page you open, including the GitHub
 
 ## Step 2: Identify the bond
 
-Use the ISIN to find the issuer and every field in the "Basic bond information" table in Step 8: face value, coupon, interest frequency, maturity and redemption schedule, secured or unsecured and the type of security, seniority, call or put options, listing, rating and rating agency, and the current price and YTM with the date of the quote.
+Use the ISIN to find the issuer and every field in the "Basic bond information" table in Step 9: face value, coupon, interest frequency, maturity and redemption schedule, secured or unsecured and the type of security, seniority, call or put options, listing, rating and rating agency, and the current price and YTM with the date of the quote.
 
 Good places to start: bond platforms that list the ISIN (for example IndiaBonds, GoldenPi, Wint Wealth, Altifi, BondBazaar), the BSE and NSE debt market pages, NSDL's ISIN search, and SEBI's Bond Central.
 
@@ -109,7 +109,7 @@ For every factor:
 
 Search the web for any alarming news about this bond, its issuer, its owners or its group that the factors above do not capture. Examples: fraud or forensic audit reports, raids or investigations, rating watch or withdrawal, defaults on other debt, lender recalls, regulatory bans, large write-offs, sudden exits of senior management, legal disputes.
 
-Report the result in a separate row below the scorecard. Do **not** include it in the average. If you find something serious, it can override the verdict (see Step 8).
+Report the result in a separate row below the scorecard. Do **not** include it in the average. If you find something serious, it can override the verdict (see Step 9).
 
 ## Step 7: Answer the key questions
 
@@ -184,7 +184,35 @@ Rules for the answers:
 - **C1.** Has the credit rating been verified with the rating agency's own report? Give the agency, rating, outlook and date from that report, and name any platform that shows a different agency or rating.
 - **C2.** Has the repayment schedule been checked in the offer document? Say whether the principal is repaid in one go at maturity or in instalments, and list every repayment date and amount. Name any platform that shows a different schedule, and say whether the YTM and duration in this evaluation use the actual schedule.
 
-## Step 8: Output, in this order
+## Step 8: Cross-check the facts before writing the output
+
+Before you ask me how I want the output, check every fact you plan to report. Check it against the sources themselves (re-open each one, or re-read the text you saved from it), not against your notes or memory. Use the built-in tools first, as in "Tool priority".
+
+**What to check, in this order**
+
+1. **Basic bond information table.** For every field:
+   - Confirm the value is written in the source exactly as you report it: number, date, name and spelling.
+   - Confirm it in a second, independent source. At least one of the two must be a primary source: the offer document, the rating agency, BSE or NSE, NSDL, or the issuer's own filings. If they disagree, use the primary source and record the conflict under "Assumptions and data gaps".
+   - Mark any field that rests on only one source, or only on non-primary sources, "(single source)".
+   - Confirm the ISIN matches the issuer and series in the offer document and on BSE, NSE or NSDL.
+2. **Key questions (Parts A, B and C).** For every answer:
+   - Confirm each number, date and name in the answer is written in a cited source.
+   - Confirm the answer actually answers the question asked.
+   - Confirm each listed source supports the answer. Remove any that does not, and add the right one.
+   - If the evidence is weaker than the answer suggests, soften the answer or change it to "Not found". Never leave a claim that no source supports.
+   - For "No" answers about fraud, defaults, court cases or regulator action, confirm you searched the places listed in Step 3, and name them.
+3. **Consistency across the report.** A fact must be the same everywhere it appears: the basic table, the key questions, the scorecard, the factor findings, and the short and long reports. Check especially the coupon, the YTM and its date, the maturity and repayment schedule, the security, the rating, the issue size and the key financial numbers. Fix any mismatch at its source, then update every place it appears.
+4. **Calculations.** Redo every calculated figure from its inputs: YTM on the actual repayment schedule, duration, debt-to-equity, interest coverage, post-tax and real return, and the spread over the government bond. Recalculate the final score and the three importance-level scores from the scorecard, check the "n of N scored" counts, and confirm the verdict and risk level match the score band and any override.
+5. **Links.** Every link must open and must contain the fact it is cited for. Replace or remove any that does not.
+6. **Dates.** Confirm each "latest" figure is the latest available (rating date, results period, price quote date), and that every number shows its date or period.
+
+**Fix, then record**
+
+- Correct every error before writing the output.
+- If you can have a separate agent that has not seen your draft check the basic table and the key-question answers against the sources, do so. Otherwise do the check yourself.
+- Add a short **Cross-check results** list to "Assumptions and data gaps": how many facts you checked, what you corrected, which fields rest on a single source, and any conflicts you could not resolve.
+
+## Step 9: Output, in this order
 
 ### Before you write the output: ask me how I want it
 
@@ -219,7 +247,7 @@ Whatever form I choose, follow these rules:
 
 ### 1. Basic bond information
 
-Show a two-column table (Field | Detail), followed by the links you used. Write "Not found" for any field you could not confirm. Never guess.
+Show a two-column table (Field | Detail), followed by the links you used. Write "Not found" for any field you could not confirm, and add "(single source)" to any field that rests on only one source (see Step 8). Never guess.
 
 | Field | Detail |
 |---|---|
@@ -347,7 +375,7 @@ Write it only as crisp bullet points under the subheadings below, with no paragr
 
 ### 7. Assumptions and data gaps
 
-List every assumption you made and every factor marked ND, so I know what to check myself. Also list every step where you used a tool other than Claude's built-in web search or web fetch, which tool you used, and why.
+List every assumption you made and every factor marked ND, so I know what to check myself. Also list every step where you used a tool other than Claude's built-in web search or web fetch, which tool you used, and why. End with the **Cross-check results** from Step 8.
 
 ## Rules for the whole response
 
