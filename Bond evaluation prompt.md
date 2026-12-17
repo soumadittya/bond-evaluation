@@ -107,8 +107,9 @@ These questions give a quick picture of the company's background and history. An
 
 Rules for the answers:
 - Start with the direct answer (for example "Yes", "No", "Founded in 1994", "12 bonds matured, all repaid on time"), then add one short sentence of evidence with numbers and dates.
-- If the answer rests on a factor already scored, cite its number from the scorecard, for example "(see #42)", instead of repeating the evidence.
-- Give a link for any new evidence, numbered [1], [2] as in the scorecard. Every link must be a page you opened during this run.
+- Under every answer, list each source it rests on: the link, the source name and how authentic the source is (High, Moderate or Low, using the levels in Step 4). Do this even when the evidence was already used for a factor in the scorecard. You may add the factor number too, for example "(see #42)", but never in place of the sources.
+- Every link must be a page you opened during this run.
+- If the answer is "Not found", write "No source found" under it and name the main places you checked.
 - Write "Not found" if you could not confirm the answer, and "Not applicable" with the reason if the question does not fit this issuer (for example, a parent company for a government bond). Never guess.
 - For the safety questions (A8, A9), give your judgment with the evidence behind it, and keep it consistent with the verdict and risk level.
 - For the geopolitical question (A12), check current news at the time of the run. Do not assume a conflict is still going on, or that no new one has started.
@@ -233,17 +234,19 @@ Show a two-column table (Field | Detail), followed by the links you used. Write 
 
 ### 2. Key questions answered
 
-Answer every question from Step 7 in two sub-sections, "Part A: Core questions" and "Part B: Background and history questions". Each is a table with these columns:
+Answer every question from Step 7 in two sub-sections, "Part A: Core questions" and "Part B: Background and history questions". Write each question as its own entry, in this layout:
 
-| # | Question | Answer | Sources |
-|---|---|---|---|
-
-- **#:** A1 to A12, and B1 to B25.
-- **Question:** as written in Step 7. You may shorten it, but keep its meaning.
+**A1. What is the parent company of the issuer?**
 - **Answer:** the direct answer first, then at most one short sentence of evidence with numbers and dates.
-- **Sources:** numbered links for new evidence, or the factor numbers the answer rests on (for example "#42").
+- **Sources:**
+  - [1] Source name · Authenticity: High · link
+  - [2] Source name · Authenticity: Moderate · link
+
+- Number the entries A1 to A12 and B1 to B25. You may shorten a question, but keep its meaning.
+- Put the sources directly under each answer, one per line, numbered [1], [2] and so on within that answer. Each line has the source name, its authenticity level (High, Moderate or Low) and the link.
+- In a document, make the link clickable on the source name or show the full link. In the chat, show the full link.
 - Keep the Part B questions in their groups and in the same order.
-- Below the Part A table, answer A12 in bullets: one bullet for each type of bond, then one bullet on what it means for this bond.
+- For A12, write the answer as bullets: one bullet for each type of bond, then one bullet on what it means for this bond. Its sources go under those bullets, as for every other answer.
 
 ### 3. Scorecard
 
