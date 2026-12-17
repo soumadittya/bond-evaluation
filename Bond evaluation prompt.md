@@ -32,17 +32,25 @@ Follow this order for every search and every page you open, including the GitHub
    - Alternative raw URL: https://raw.githubusercontent.com/soumadittya/bond-evaluation/master/Bond%20evaluation%20factors.md
    - Page view, if both raw links fail: https://github.com/soumadittya/bond-evaluation/blob/master/Bond%20evaluation%20factors.md
 2. Never use a remembered, cached or earlier copy of this framework. If you cannot fetch the file, **stop** and tell me. Do not evaluate from memory.
-3. Use the table under **"All factors at a glance"** as the master list. Evaluate every factor in it, in the same order and with the same numbering. Do not add, drop, merge or rename factors. The number of factors may change over time; use whatever the file contains today.
-4. For what each factor means and what good or bad looks like, use the file's descriptions:
+3. **Check that the copy is current.** Web fetch can return an old cached copy of a GitHub page instead of the live file.
+   - When this prompt was last updated, the file had **60 factors**. If the copy you fetched has fewer, it is out of date.
+   - If the copy is out of date, fetch the live file straight from the repository with git (clone or fetch https://github.com/soumadittya/bond-evaluation and read the file from the master branch). Log this as a fallback (see "Tool priority").
+   - If you still cannot get the current version, **stop** and tell me.
+4. Use the table under **"All factors at a glance"** as the master list. Evaluate every factor in it, in the same order and with the same numbering. Do not add, drop, merge or rename factors. The number of factors may change over time; use whatever the file contains today.
+5. For what each factor means and what good or bad looks like, use the file's descriptions:
    - Company factors: the "Long Description" section, especially the "What to look for" points.
    - Bond factors: the "Bond-specific factors" and "Bond factors by availability and importance" sections.
-5. Before evaluating, confirm in one line how many factors you loaded from the file.
+6. Before evaluating, confirm in one line how many factors you loaded from the file, and that the copy is the current version.
 
 ## Step 2: Identify the bond
 
 Use the ISIN to find the issuer and every field in the "Basic bond information" table in Step 8: face value, coupon, interest frequency, maturity and redemption schedule, secured or unsecured and the type of security, seniority, call or put options, listing, rating and rating agency, and the current price and YTM with the date of the quote.
 
 Good places to start: bond platforms that list the ISIN (for example IndiaBonds, GoldenPi, Wint Wealth, Altifi, BondBazaar), the BSE and NSE debt market pages, NSDL's ISIN search, and SEBI's Bond Central.
+
+Bond platforms can show wrong details. Two fields must always be confirmed from the primary source, never from a platform alone:
+- **Credit rating:** confirm the agency, rating, outlook and date from the rating agency's own rationale or website (see Step 3). If a platform shows a different agency or rating, use the agency's version and record the conflict under "Assumptions and data gaps".
+- **Redemption schedule:** confirm from the offer document (Key Information Document, Information Memorandum or prospectus) whether the principal is repaid in one go at maturity or in instalments, with every date and amount. Platforms often show only the final maturity date.
 
 If the ISIN belongs to a government security or a state government bond, the issuer is the government. Mark every company-specific factor **N/A (sovereign issuer)** and evaluate only the bond-specific factors.
 
@@ -51,7 +59,8 @@ If the ISIN belongs to a government security or a state government bond, the iss
 Open and read the actual documents. Search snippets are not enough. Prefer the latest versions.
 
 - The bond's Key Information Document, Information Memorandum or prospectus, plus the General Information Document if one is referred to.
-- Every current rating rationale for the issuer and the bond (CRISIL, ICRA, CARE, India Ratings, Acuité, Infomerics, Brickwork), including rating history.
+- Every current rating rationale for the issuer and the bond (CRISIL, ICRA, CARE, India Ratings, Acuité, Infomerics, Brickwork), including rating history. Open each one on the agency's own website; this is how the rating is verified (see Step 2).
+- The redemption schedule in the offer document, usually in its cash-flow or redemption annexure.
 - The issuer's latest quarterly or half-yearly results filed on BSE or NSE, including the auditor's review report and the security cover certificate.
 - The latest investor presentation and annual report.
 - The shareholding pattern on BSE or NSE, if the company's shares are listed.
@@ -78,6 +87,7 @@ For every factor:
 4. **N/A:** if a factor does not apply to this bond or issuer (for example, net debt to EBITDA for a lender, or promoter pledging when there is no promoter), write **N/A**, give the reason, and leave it out of the average.
 5. **Not found:** if you cannot find the data after a reasonable search, write **ND (no data)** and leave it out of the average. Never guess a value.
 6. Never make up a number, a link or a source. Every link you list must be a page you actually opened during this run. If you calculated a value (for example, interest coverage from profit and finance cost), cite the source of the inputs and show the calculation in the factor findings.
+7. If the principal is repaid in instalments, base the YTM, duration and average life (how long your money is tied up on average) on the actual cash flows in the offer document's schedule. If a platform's YTM assumes a single repayment at maturity, show both figures and say which one you used.
 
 **Rating source authenticity:**
 - **High:** regulators (SEBI, RBI), stock exchanges (BSE, NSE), depositories (NSDL, CDSL), SEBI-registered rating agencies, and the issuer's own filed documents (results, offer documents, annual reports, filed investor presentations).
@@ -113,6 +123,7 @@ Rules for the answers:
 - Write "Not found" if you could not confirm the answer, and "Not applicable" with the reason if the question does not fit this issuer (for example, a parent company for a government bond). Never guess.
 - For the safety questions (A8, A9), give your judgment with the evidence behind it, and keep it consistent with the verdict and risk level.
 - For the geopolitical question (A12), check current news at the time of the run. Do not assume a conflict is still going on, or that no new one has started.
+- For the verification checks (C1, C2), start the answer with **"Verified: Yes"** or **"Verified: No"**. "Yes" means you opened the primary source during this run and read the detail there. The primary source is the rating agency's rationale for C1 and the offer document for C2, and its link must be the first source listed. If "No", say why (for example, the document could not be found or opened) and what the answer rests on instead.
 
 ### Part A: Core questions
 
@@ -168,6 +179,11 @@ Rules for the answers:
 - **B24.** If I need my money early, who will buy the bond from me, and at what price?
 - **B25.** Is my nomination set up so my family gets paid if something happens to me? You cannot see my account, so tell me what to check and where.
 
+### Part C: Verification checks
+
+- **C1.** Has the credit rating been verified with the rating agency's own report? Give the agency, rating, outlook and date from that report, and name any platform that shows a different agency or rating.
+- **C2.** Has the repayment schedule been checked in the offer document? Say whether the principal is repaid in one go at maturity or in instalments, and list every repayment date and amount. Name any platform that shows a different schedule, and say whether the YTM and duration in this evaluation use the actual schedule.
+
 ## Step 8: Output, in this order
 
 ### Before you write the output: ask me how I want it
@@ -218,13 +234,13 @@ Show a two-column table (Field | Detail), followed by the links you used. Write 
 | Coupon type | Fixed / floating / zero-coupon / step-up; any rating-linked step-up |
 | Interest payment frequency | Monthly / quarterly / annual / at maturity |
 | Next interest payment date | |
-| Maturity date and redemption schedule | Bullet or staggered, with the dates and amounts |
+| Maturity date and redemption schedule | One repayment at maturity or instalments, with every date and amount, taken from the offer document (see C2) |
 | Call or put options | Dates, or "None" |
 | Secured or unsecured | |
 | Type of security (if secured) | What backs the bond (for example, hypothecation of loan receivables, mortgage of property), exclusive or shared (pari passu) charge, and the minimum security cover |
 | Seniority | Senior / subordinated / perpetual |
 | Guarantee | Who guarantees it, or "Not guaranteed" |
-| Credit rating(s) | Agency, rating, outlook and date of each |
+| Credit rating(s) | Agency, rating, outlook and date of each, taken from the agency's own report (see C1) |
 | Listing | Exchange, or "Unlisted" |
 | Issue size and mode of issue | Public issue or private placement |
 | Debenture trustee | |
@@ -234,7 +250,7 @@ Show a two-column table (Field | Detail), followed by the links you used. Write 
 
 ### 2. Key questions answered
 
-Answer every question from Step 7 in two sub-sections, "Part A: Core questions" and "Part B: Background and history questions". Write each question as its own entry, in this layout:
+Answer every question from Step 7 in three sub-sections: "Part A: Core questions", "Part B: Background and history questions" and "Part C: Verification checks". Write each question as its own entry, in this layout:
 
 **A1. What is the parent company of the issuer?**
 - **Answer:** the direct answer first, then at most one short sentence of evidence with numbers and dates.
@@ -242,11 +258,12 @@ Answer every question from Step 7 in two sub-sections, "Part A: Core questions" 
   - [1] Source name · Authenticity: High · link
   - [2] Source name · Authenticity: Moderate · link
 
-- Number the entries A1 to A12 and B1 to B25. You may shorten a question, but keep its meaning.
+- Number the entries A1 to A12, B1 to B25, and C1 to C2. You may shorten a question, but keep its meaning.
 - Put the sources directly under each answer, one per line, numbered [1], [2] and so on within that answer. Each line has the source name, its authenticity level (High, Moderate or Low) and the link.
 - In a document, make the link clickable on the source name or show the full link. In the chat, show the full link.
 - Keep the Part B questions in their groups and in the same order.
 - For A12, write the answer as bullets: one bullet for each type of bond, then one bullet on what it means for this bond. Its sources go under those bullets, as for every other answer.
+- For C1 and C2, the answer starts with "Verified: Yes" or "Verified: No", and the first source is the link to the agency's rationale (C1) or the offer document (C2). For C2, if the principal is repaid in instalments, list each date and amount as a bullet under the answer.
 
 ### 3. Scorecard
 
@@ -298,7 +315,7 @@ Write it only as crisp bullet points, one idea per bullet, no paragraphs. A read
 - **Deal-breakers:** any red flag or alarming news, or "None found".
 - **Best suited for:** one line, for example "investors comfortable with A-rated NBFC risk who can hold to maturity".
 
-Keep it to 10 bullets at most.
+Keep it to these 12 bullets at most, and add nothing else.
 
 ### 6. Long report
 
