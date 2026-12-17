@@ -2,7 +2,7 @@
 
 ## ■ All factors at a glance
 
-All 48 factors, ordered from easiest to hardest to find, with the most important first within each group.
+All 60 factors, ordered from easiest to hardest to find, with the most important first within each group.
 
 | # | Type of factor | Factor | Importance | Ease of access |
 | --- | --- | --- | --- | --- |
@@ -22,38 +22,50 @@ All 48 factors, ordered from easiest to hardest to find, with the most important
 | 14 | Company-specific | Sector risk | High | Easy |
 | 15 | Company-specific | Track record | High | Easy |
 | 16 | Company-specific | Market reputation and news | High | Easy |
-| 17 | Bond-specific | Call and put options | Moderate | Easy |
-| 18 | Bond-specific | Coupon structure | Moderate | Easy |
-| 19 | Bond-specific | Purchase price and costs | Moderate | Easy |
-| 20 | Bond-specific | Where you buy | Moderate | Easy |
-| 21 | Company-specific | Net debt to EBITDA | Moderate | Easy |
-| 22 | Company-specific | Funding mix | Moderate | Easy |
-| 23 | Company-specific | Collections and unsecured loans | Moderate | Easy |
-| 24 | Company-specific | Market position | Moderate | Easy |
-| 25 | Bond-specific | Headline coupon rate | Low | Easy |
-| 26 | Bond-specific | Minimum investment size | Low | Easy |
-| 27 | Bond-specific | Interest payment frequency | Low | Easy |
-| 28 | Bond-specific | Brand, ads and platform tags | Low | Easy |
-| 29 | Bond-specific | Issue size | Low | Easy |
-| 30 | Bond-specific | Exchange listing and mechanics | Low | Easy |
-| 31 | Bond-specific | Day-to-day price moves | Low | Easy |
-| 32 | Bond-specific | Interest-rate risk (duration) | High | Moderate |
-| 33 | Bond-specific | Post-tax return | High | Moderate |
-| 34 | Bond-specific | Inflation and real return | High | Moderate |
-| 35 | Company-specific | Business stability | High | Moderate |
-| 36 | Company-specific | Near-term debt vs liquidity | High | Moderate |
-| 37 | Company-specific | Asset-liability mismatch | High | Moderate |
-| 38 | Company-specific | Promoter history | High | Moderate |
-| 39 | Company-specific | Ownership and legal cases | High | Moderate |
-| 40 | Company-specific | Bond issue history | High | Moderate |
-| 41 | Bond-specific | Covenants and offer terms | Moderate | Moderate |
-| 42 | Bond-specific | Concentration | Moderate | Moderate |
-| 43 | Company-specific | Loan concentration | Moderate | Moderate |
-| 44 | Bond-specific | Liquidity and tenure fit | High | Difficult |
-| 45 | Bond-specific | Geopolitical and economic risk | High | Difficult |
-| 46 | Company-specific | Group debt and contagion | High | Difficult |
-| 47 | Company-specific | Parent support | High | Difficult |
-| 48 | Company-specific | Related-party transactions | Moderate | Difficult |
+| 17 | Company-specific | Business model | High | Easy |
+| 18 | Bond-specific | Call and put options | Moderate | Easy |
+| 19 | Bond-specific | Coupon structure | Moderate | Easy |
+| 20 | Bond-specific | Purchase price and costs | Moderate | Easy |
+| 21 | Bond-specific | Where you buy | Moderate | Easy |
+| 22 | Company-specific | Net debt to EBITDA | Moderate | Easy |
+| 23 | Company-specific | Funding mix | Moderate | Easy |
+| 24 | Company-specific | Collections and unsecured loans | Moderate | Easy |
+| 25 | Company-specific | Market position | Moderate | Easy |
+| 26 | Bond-specific | Headline coupon rate | Low | Easy |
+| 27 | Bond-specific | Minimum investment size | Low | Easy |
+| 28 | Bond-specific | Interest payment frequency | Low | Easy |
+| 29 | Bond-specific | Brand, ads and platform tags | Low | Easy |
+| 30 | Bond-specific | Issue size | Low | Easy |
+| 31 | Bond-specific | Exchange listing and mechanics | Low | Easy |
+| 32 | Bond-specific | Day-to-day price moves | Low | Easy |
+| 33 | Bond-specific | Nomination and holding setup | Low | Easy |
+| 34 | Bond-specific | Interest-rate risk (duration) | High | Moderate |
+| 35 | Bond-specific | Post-tax return | High | Moderate |
+| 36 | Bond-specific | Inflation and real return | High | Moderate |
+| 37 | Bond-specific | Downgrade triggers and headroom | High | Moderate |
+| 38 | Company-specific | Business stability | High | Moderate |
+| 39 | Company-specific | Near-term debt vs liquidity | High | Moderate |
+| 40 | Company-specific | Asset-liability mismatch | High | Moderate |
+| 41 | Company-specific | Promoter history | High | Moderate |
+| 42 | Company-specific | Ownership and legal cases | High | Moderate |
+| 43 | Company-specific | Bond issue history | High | Moderate |
+| 44 | Company-specific | Fundraising signals | High | Moderate |
+| 45 | Company-specific | Asset sales and window dressing | High | Moderate |
+| 46 | Bond-specific | Covenants and offer terms | Moderate | Moderate |
+| 47 | Bond-specific | Concentration | Moderate | Moderate |
+| 48 | Bond-specific | Debenture trustee | Moderate | Moderate |
+| 49 | Company-specific | Loan concentration | Moderate | Moderate |
+| 50 | Company-specific | Corporate history and changes | Moderate | Moderate |
+| 51 | Company-specific | Management experience | Moderate | Moderate |
+| 52 | Company-specific | Board independence | Moderate | Moderate |
+| 53 | Company-specific | Customer and depositor complaints | Low | Moderate |
+| 54 | Bond-specific | Liquidity and tenure fit | High | Difficult |
+| 55 | Bond-specific | Geopolitical and economic risk | High | Difficult |
+| 56 | Company-specific | Group debt and contagion | High | Difficult |
+| 57 | Company-specific | Parent support | High | Difficult |
+| 58 | Bond-specific | Investor base | Moderate | Difficult |
+| 59 | Bond-specific | Trading history of past bonds | Moderate | Difficult |
+| 60 | Company-specific | Related-party transactions | Moderate | Difficult |
 
 ## ■ Bond-specific factors
 
@@ -67,6 +79,7 @@ All 48 factors, ordered from easiest to hardest to find, with the most important
 - **Post-tax return**: what's left after slab tax on interest, capital gains tax and TDS.
 - **Inflation and real return**: yield minus inflation is what you really earn.
 - **Geopolitical and economic risk**: how wars, oil prices and global events can move interest rates, inflation and the issuer's business.
+- **Downgrade triggers and headroom**: what the rating agency says would cause a downgrade, and how close the company is to it.
 
 ### ▸ Moderate importance
 
@@ -76,6 +89,9 @@ All 48 factors, ordered from easiest to hardest to find, with the most important
 - **Concentration**: spread money across issuers, sectors and maturities.
 - **Where you buy**: a SEBI-registered platform, a broker or RBI Retail Direct; hold the bonds in demat.
 - **Covenants and offer terms**: what counts as a default, rating-linked coupon step-ups, disclosure commitments.
+- **Debenture trustee**: who acts for bondholders if the company defaults, and how well it has handled past defaults.
+- **Investor base**: whether banks, mutual funds and insurers bought the bond, or mainly retail investors.
+- **Trading history of past bonds**: whether the issuer's older bonds traded near face value or at deep discounts.
 
 ### ▸ Low importance
 
@@ -86,6 +102,7 @@ All 48 factors, ordered from easiest to hardest to find, with the most important
 - **Issue size**: slight effect on liquidity.
 - **Exchange listing and mechanics**: NSE or BSE, settlement and record dates.
 - **Day-to-day price moves**: noise if you hold to maturity.
+- **Nomination and holding setup**: hold bonds in demat with a nominee, so your family is paid without a long claim.
 
 ## ■ Company-specific factors
 
@@ -96,6 +113,9 @@ All 48 factors, ordered from easiest to hardest to find, with the most important
 - **Market position**: leaders survive downturns that sink small players.
 - **Track record**: years in operation and how it handled past downturns.
 - **Market reputation and news**: what news, analysts and investors say about the company and its bonds.
+- **Business model**: what the company does and how it makes money.
+- **Corporate history and changes**: past name changes, new owners, mergers, restructurings or rescues.
+- **Customer and depositor complaints**: how often customers or depositors complain, and about what.
 
 ### ▸ Financial strength
 
@@ -104,6 +124,8 @@ All 48 factors, ordered from easiest to hardest to find, with the most important
 - **Interest coverage**: EBITDA ÷ interest; above 3x is comfortable, below 1.5x is a warning.
 - **Operating cash flow**: profits should turn into cash; years of negative flow is a warning.
 - **Near-term debt vs liquidity**: cash and bank lines should cover debt due within 12 months.
+- **Fundraising signals**: how often it borrows, at what cost compared with peers, and any cancelled or postponed raises.
+- **Asset sales and window dressing**: selling bad loans or assets, often near results, so the numbers look better.
 
 ### ▸ NBFC and bank metrics
 
@@ -123,6 +145,8 @@ All 48 factors, ordered from easiest to hardest to find, with the most important
 - **Related-party transactions**: large loans to group entities.
 - **Filings, regulators and management**: late results, SEBI or RBI action, senior exits.
 - **Ownership and legal cases**: who owns the company, and any court cases or fraud allegations against it or its owners.
+- **Management experience**: how long the CEO and senior team have been in place, and their past record.
+- **Board independence**: whether the independent directors are experienced and truly independent of the owners.
 
 ### ▸ Backing and track record
 
@@ -154,6 +178,7 @@ Most of the high-importance factors are in the easy group, so public data covers
 - **Market position**: **Medium**.
 - **Track record**: **High**. A company's age alone proves little.
 - **Market reputation and news**: **High**. Easy to search; trust business papers and rating reports over social media.
+- **Business model**: **High**. You can't judge the risk without knowing how the company earns money.
 
 ### ▸ Online, but you need to dig and judge
 
@@ -164,6 +189,12 @@ Most of the high-importance factors are in the easy group, so public data covers
 - **Promoter history**: **High**.
 - **Ownership and legal cases**: **High**. Owners are public; court cases take searching.
 - **Bond issue history**: **High**. Past and matured bonds are listed by issuer on bond platforms and NSDL.
+- **Fundraising signals**: **High**. A cancelled or unusually costly raise can mean lenders are wary.
+- **Asset sales and window dressing**: **High**. Selling bad loans can hide how many there really are.
+- **Corporate history and changes**: **Medium**. A new name or owner can hide a troubled past.
+- **Management experience**: **Medium**. Backgrounds are in the annual report and offer document.
+- **Board independence**: **Medium**. Judge the directors' expertise and ties to the owners.
+- **Customer and depositor complaints**: **Low**. Shows how the company treats people, but rarely predicts a default on its own.
 
 ### ▸ Very difficult to find
 
@@ -193,6 +224,7 @@ Most bond-specific factors are easy to find, because the bond's terms are shown 
 - **Issue size**: **Low**.
 - **Exchange listing and mechanics**: **Low**.
 - **Day-to-day price moves**: **Low**.
+- **Nomination and holding setup**: **Low**. Set up in your demat account in a few minutes.
 
 ### ▸ Online, but you need to dig and judge
 
@@ -201,6 +233,8 @@ Most bond-specific factors are easy to find, because the bond's terms are shown 
 - **Covenants and offer terms**: **Moderate**. Buried in an offer document that often runs past 100 pages.
 - **Inflation and real return**: **High**. Needs your own estimate of future inflation.
 - **Concentration**: **Moderate**. Worked out from your own holdings, not found online.
+- **Downgrade triggers and headroom**: **High**. Listed in the rating report as "rating sensitivity factors"; you compare them with the latest numbers.
+- **Debenture trustee**: **Moderate**. Named in the offer document; its record in past defaults takes searching.
 
 ### ▸ Very difficult to find
 
@@ -211,6 +245,8 @@ Most bond-specific factors are easy to find, because the bond's terms are shown 
   - **Corporate bonds:** Depends on the business. Companies that import oil or raw materials, sell to affected regions, or owe money in foreign currency are hit hardest.
   - **NBFC and bank bonds:** Their borrowing costs rise with interest rates, and their borrowers may struggle with higher prices. Lower-rated lenders find it harder to raise money in a crisis.
   - **Floating-rate bonds:** Interest rises along with rates, so prices hold up better, but the issuer's credit risk remains.
+- **Investor base**: **Moderate**. Who bought the bond is rarely public; rating reports and allotment news sometimes hint at it.
+- **Trading history of past bonds**: **Moderate**. Exchange trade data for older bonds is patchy, and many never traded.
 
 ## ■ Company factors by availability and importance - Long Description
 
@@ -320,6 +356,12 @@ Each company factor in plain language: what it is, why it matters, and what to l
 - **Why it matters:** News often flags trouble early, such as a fraud allegation, a lender pulling out or an unhappy regulator, before it shows up in the numbers.
 - **What to look for:** Search recent news on the company and its owners. Trust established business papers and rating reports over social media posts, forums and paid promotions on bond platforms.
 
+**Business model** (Importance: High)
+
+- **What it is:** What the company actually does: what it sells or lends, to whom, and how it makes a profit.
+- **Why it matters:** Every other number only makes sense once you know the business. A lender to small borrowers carries different risks from a power producer or a property developer.
+- **What to look for:** A business you can explain in one or two sentences, with clear sources of income. The rating report and the annual report describe it.
+
 ### ▸ Online, but you need to dig and judge
 
 **Business stability** (Importance: High)
@@ -363,6 +405,42 @@ Each company factor in plain language: what it is, why it matters, and what to l
 - **What it is:** When the company first issued bonds, how many it has issued since, how many have already matured, and whether every one was repaid on time.
 - **Why it matters:** A company that has repaid many bonds on time, through good years and bad, has shown it honours its debts. A first-time issuer has no such record.
 - **What to look for:** A long run of bonds matured and repaid without delay. Bond platforms and NSDL's ISIN search list an issuer's past and current bonds, and the offer document must disclose any past delays.
+
+**Fundraising signals** (Importance: High)
+
+- **What it is:** How often the company raises money, what interest it pays compared with similar companies, and whether it has cancelled, postponed or shrunk a planned bond issue or loan.
+- **Why it matters:** A company that must borrow constantly, pay well above its peers, or call off a raise may be finding lenders unwilling. That is often the first sign of a cash crunch.
+- **What to look for:** Borrowing costs in line with similar-rated companies, and no cancelled or shrunken issues. Exchange announcements and bond platform listings show recent raises.
+
+**Asset sales and window dressing** (Importance: High)
+
+- **What it is:** Selling bad loans (often to an asset reconstruction company, or ARC) or other assets, especially just before results, so the reported numbers look better.
+- **Why it matters:** Bad loans sold this way vanish from the reported NPAs, but the losses don't. The company may also receive security receipts instead of cash, which can lose value later.
+- **What to look for:** Large ARC or asset sales near the end of a quarter, NPAs that drop sharply right after a sale, and security receipts on the balance sheet. Results filings and investor presentations disclose these.
+
+**Corporate history and changes** (Importance: Moderate)
+
+- **What it is:** The company's past: name changes, changes of owner or main business, mergers, restructurings, and any time it was rescued by someone else.
+- **Why it matters:** A new name or owner can hide a troubled past, and a company that needed rescuing once may need it again.
+- **What to look for:** Former names in the company's records on the MCA website and in the offer document, and the reasons behind any merger or change of control.
+
+**Management experience** (Importance: Moderate)
+
+- **What it is:** Who runs the company day to day (the CEO or managing director and the senior team), how long they have been in their roles, and their record elsewhere.
+- **Why it matters:** Experienced, stable leaders steer through bad years better. Frequent changes at the top often come before trouble.
+- **What to look for:** Leaders with long relevant experience and several years in their roles. The annual report and offer document list their backgrounds.
+
+**Board independence** (Importance: Moderate)
+
+- **What it is:** Whether the independent directors, who are meant to keep a check on the owners and management, are experienced and genuinely independent.
+- **Why it matters:** A weak or friendly board is less likely to stop risky decisions or money being moved out of the company.
+- **What to look for:** Independent directors with relevant expertise, no close ties to the promoters, and no sudden resignations. The corporate governance section of the annual report lists them.
+
+**Customer and depositor complaints** (Importance: Low)
+
+- **What it is:** Complaints by the company's customers or depositors on consumer forums, social media, or to regulators such as the RBI ombudsman.
+- **Why it matters:** Many complaints about harsh recovery, hidden charges or late deposit repayments point to poor practices and possible regulatory action.
+- **What to look for:** A low and steady level of complaints. Treat single angry posts with caution and look for patterns.
 
 ### ▸ Very difficult to find
 
