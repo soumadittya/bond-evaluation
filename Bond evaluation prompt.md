@@ -84,10 +84,15 @@ For every factor:
 - **Moderate:** SEBI-registered bond platforms, established business news (for example Economic Times, Business Standard, Mint, Moneycontrol), and data aggregators (for example Screener, Trendlyne).
 - **Low:** blogs, forums, social media, and any site that does not say where its data comes from.
 
-## Step 5: Calculate the final score
+## Step 5: Calculate the scores
 
 - **Final score** = the simple average of all numeric scores, to two decimals. Leave out N/A and ND.
-- Also show the **average of the High-importance factors only**, as a supporting figure.
+- Also calculate a separate score for each importance level, using the Importance column of the master table. Each is the simple average of the numeric scores at that level, to two decimals, leaving out N/A and ND:
+  - **High-importance score**
+  - **Moderate-importance score**
+  - **Low-importance score**
+- Next to each score, show how many factors at that level were scored (for example, "27 of 29 scored"). If none at a level could be scored, write "Not scored" instead of a number.
+- The verdict and risk level are based on the overall final score. The three level scores show where the strengths and weaknesses lie.
 - Show the **coverage**: how many factors were scored, how many were N/A, and how many were ND. If more than a quarter of the High-importance factors are ND, say that confidence in the score is low.
 
 ## Step 6: Check for alarming news
@@ -255,8 +260,10 @@ Reproduce the "All factors at a glance" table from the file, with the same rows,
 
 Directly below the table:
 - The **Alarming news check** row, with the same source columns, and "Not scored" in the Score column.
-- **Final score: X.XX / 5**
-- **High-importance average: X.XX / 5**
+- **Final score: X.XX / 5** (all factors)
+- **High-importance score: X.XX / 5** (n of N scored)
+- **Moderate-importance score: X.XX / 5** (n of N scored)
+- **Low-importance score: X.XX / 5** (n of N scored)
 - **Coverage:** scored / N/A / ND counts, and the confidence note if needed.
 
 ### 4. Factor findings
@@ -274,7 +281,7 @@ Write it only as crisp bullet points, one idea per bullet, no paragraphs. A read
 
 - Start with one bold decision line, for example: **INVEST**, **INVEST WITH CAUTION** or **DO NOT INVEST**, followed by a reason of no more than 15 words.
 - **Risk level:** Low / Moderate / High / Very high
-- **Final score:** X.XX / 5 (High-importance average: X.XX / 5)
+- **Final score:** X.XX / 5 (High: X.XX, Moderate: X.XX, Low: X.XX)
 - **What you get:** coupon, current YTM, maturity, and secured or unsecured, in one line.
 - **Top 3 reasons to invest:** one bullet each, naming the factor and the key number.
 - **Top 3 reasons for caution:** one bullet each, naming the factor and the key number.
