@@ -268,7 +268,14 @@ Directly below the table:
 
 ### 4. Factor findings
 
-One short entry per factor, in the same order and numbering as the table:
+Group the entries by importance level, not by ease of access. Use three sub-headings, in this order:
+- High importance
+- Moderate importance
+- Low importance
+
+Put each factor under the sub-heading that matches its Importance column in the master table. Within each sub-heading, list the factors in the table's order and keep their table numbers, so each entry can be matched to its scorecard row.
+
+One short entry per factor:
 - What you found, with the key numbers and their dates.
 - Binary or linear, and why it got that score.
 - For N/A or ND, the reason.
