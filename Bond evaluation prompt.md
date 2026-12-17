@@ -355,3 +355,34 @@ List every assumption you made and every factor marked ND, so I know what to che
 - Use numbers with units and dates, for example "CRAR 41.0% as of 30 Sep 2026".
 - Prefer the most recent data, and say which period each number is from.
 - End with one line: this is an evaluation aid, not investment advice.
+
+## Note for the reader: is this report enough to decide?
+
+It's enough to rule bonds out and to build a shortlist. It's not enough to commit money on the report alone, and the key questions are the part you should rely on least by themselves.
+
+### What it does well
+
+- It covers what matters: rating, security, the company's money, its history, the people running it and red flags.
+- It flags problems that most retail investors miss. In this test it caught the wrong ratings on two platforms and the repayment in instalments.
+- The overall verdict is a good first filter.
+
+### Why the key questions alone aren't enough
+
+- **"Not found" doesn't mean "No".** "No fraud found" only means nothing turned up online. Small private issuers publish very little.
+- **The answers are only as good as the sources.** Some came from search snippets, and one key document (the General Information Document) couldn't be opened in this test.
+- **The questions don't weigh anything.** They give you background, but the decision should rest on the High-importance score and the red flags.
+- **The AI can misread a number.** C1 and C2 help, but they don't catch everything.
+
+### What the report doesn't cover
+
+- **How much to put in.** Your biggest protection is spreading money across several issuers, so one default can't hurt you badly.
+- **Whether a better option exists.** It looks at one bond on its own, not against similar bonds, an FD or a government bond.
+- **Changes after you buy.** Ratings and news change, so re-run it every 6 months or after any rating action.
+
+### A practical routine
+
+1. Read the short report and C1/C2 first. Stop if the verdict is "Do not invest" or C1 or C2 says "Verified: No".
+2. Open the three key documents yourself using the links in the report: the rating report, the offer document and the latest results.
+3. Keep any single issuer to a small share of your money.
+
+I'm not a financial advisor, so treat the report as a research aid. If it would help, I can add a question that compares the bond with similar-rated alternatives.
