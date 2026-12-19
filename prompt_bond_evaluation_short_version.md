@@ -18,7 +18,7 @@ Fetch these three files fresh at the start of every run. Never use a copy from m
 
 - Add a cache-busting query to each link, for example `?nocache=` followed by the current date and time, so you get the live file and not an old cached copy.
 - If a fetch fails, try the page view (replace `raw.githubusercontent.com/soumadittya/bond-evaluation/master/` with `github.com/soumadittya/bond-evaluation/blob/master/`), then a live fetch with another tool (see section 2).
-- If the Re-check list comes back empty, confirm on its page view that the file really is empty. If it is, skip the cross-check (section 6) and say so in the doc.
+- If the Re-check list comes back empty, confirm on its page view that the file really is empty. If it is, skip the cross-check (section 7) and say so in the doc.
 - If you cannot get a file at all, stop and tell me. Do not work from memory.
 
 ## 2. Web research rule (strict)
@@ -57,7 +57,22 @@ Authenticity levels, for the table and the answers:
 - **Moderate:** established bond platforms and reputable news media.
 - **Low:** blogs, forums, aggregators and unknown sites.
 
-## 5. Answer the questions
+## 5. Ratings table
+
+Put this table right after the basic bond information table, under the heading "Ratings". Search every rating agency that might rate this bond: CRISIL, ICRA, CARE, India Ratings, Acuité, Infomerics and Brickwork. Add one row for each agency that rates it.
+
+| Rating Agency name | Rating | Link to the source | Authenticity level |
+|---|---|---|---|
+
+- **Rating:** the rating, outlook and date, for example "A+ / Positive, 26 Oct 2026".
+- **Link to the source:** the agency's own rationale or rating page, so the authenticity is High wherever you can find it. Use a platform or news page only if the agency's own page cannot be found, and give it a lower authenticity level.
+- Rate the link's authenticity with the levels in section 4.
+- List only ratings for this bond. If an agency rates the issuer but you could not confirm that it rates this ISIN, add the row anyway and say so in the Rating cell.
+- If a rating was withdrawn or is on watch, say so in the Rating cell.
+- If no agency rates the bond, write one row: "No rating found", with the places you checked.
+- Keep the "Credit rating(s)" row in the basic table consistent with this table.
+
+## 6. Answer the questions
 
 - Use the question file's headings exactly: its top heading as a level-1 heading, then each section heading (A., B., C. and so on) as a level-2 heading, in the same order.
 - Under each section, answer every question in order. Start with the question number and text in bold, exactly as in the file, including sub-questions (for example A.8.1).
@@ -71,7 +86,7 @@ Authenticity levels, for the table and the answers:
   - [1] Source name · Authenticity: High · link
   - [2] Source name · Authenticity: Moderate · link
 
-## 6. Cross-check only the questions in the Re-check list
+## 7. Cross-check only the questions in the Re-check list
 
 - Cross-check only the question numbers in the Re-check list. Do not cross-check anything else.
 - For each listed question:
@@ -81,7 +96,7 @@ Authenticity levels, for the table and the answers:
   - Add "(re-checked)" after the question number in the doc.
 - If a listed number does not exist in the question file, say so under "Cross-check results".
 
-## 7. Alarming news check
+## 8. Alarming news check
 
 After answering the questions, search the news for anything bad an investor should know about this bond, the issuer, its owners and its parent company:
 - defaults or delayed payments, rating downgrades or rating watches
@@ -94,15 +109,16 @@ Search the last 12 months first, then older major events.
 - If something is serious, say so clearly at the top of this section.
 - If you find nothing, write "No alarming news found" and list what you searched.
 
-## 8. Save to a Claude Doc
+## 9. Save to a Claude Doc
 
 Create a new Claude Doc titled "Bond evaluation: <ISIN> – <issuer short name>", with the content in this order:
 1. One line under the title: issuer, bond name and evaluation date.
 2. Basic bond information (the table from section 4).
-3. The question file's headings with the answers (section 5).
-4. Alarming news check (section 7).
-5. Cross-check results: which questions were re-checked and what changed, or "The Re-check list is empty, so nothing was cross-checked."
-6. Notes: conflicting data, external tools used and why, and the line "This is an evaluation aid, not investment advice."
+3. Ratings (the table from section 5).
+4. The question file's headings with the answers (section 6).
+5. Alarming news check (section 8).
+6. Cross-check results: which questions were re-checked and what changed, or "The Re-check list is empty, so nothing was cross-checked."
+7. Notes: conflicting data, external tools used and why, and the line "This is an evaluation aid, not investment advice."
 
 Heading format:
 - The doc title is not a heading.
