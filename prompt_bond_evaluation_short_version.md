@@ -109,16 +109,32 @@ Search the last 12 months first, then older major events.
 - If something is serious, say so clearly at the top of this section.
 - If you find nothing, write "No alarming news found" and list what you searched.
 
-## 9. Save to a Claude Doc
+## 9. Link To Buying Platforms
+
+Build this section last, after everything else is done. In the doc, place it at the very beginning, before the basic bond information table (see section 10).
+
+Find the pages where this bond can be bought on online bond platforms, for example IndiaBonds, GoldenPi, Wint Wealth, Groww, Upstox, Jiraaf, Grip Invest, Altifi, Aspero, BondsIndia, Stable Money and BondBazaar.
+
+| Platform | Link to this bond's page | Note |
+|---|---|---|
+
+- Reuse the platform pages you already opened; search only for the other platforms.
+- Link to the page for this exact bond, not the platform's home page. Confirm the page shows this ISIN.
+- **Note:** what the page shows, in a few words: price or YTM with its date, or "Sold out" or "Not available to buy" if the page says so.
+- Leave out platforms that do not list this bond. Under the table, add one line naming the platforms you checked where it was not listed.
+- If no platform lists it, write "Not found on any platform checked" and name the platforms you checked.
+
+## 10. Save to a Claude Doc
 
 Create a new Claude Doc titled "Bond evaluation: <ISIN> – <issuer short name>", with the content in this order:
 1. One line under the title: issuer, bond name and evaluation date.
-2. Basic bond information (the table from section 4).
-3. Ratings (the table from section 5).
-4. The question file's headings with the answers (section 6).
-5. Alarming news check (section 8).
-6. Cross-check results: which questions were re-checked and what changed, or "The Re-check list is empty, so nothing was cross-checked."
-7. Notes: conflicting data, external tools used and why, and the line "This is an evaluation aid, not investment advice."
+2. Link To Buying Platforms (the table from section 9). It goes first, before the basic table, even though you build it last.
+3. Basic bond information (the table from section 4).
+4. Ratings (the table from section 5).
+5. The question file's headings with the answers (section 6).
+6. Alarming news check (section 8).
+7. Cross-check results: which questions were re-checked and what changed, or "The Re-check list is empty, so nothing was cross-checked."
+8. Notes: conflicting data, external tools used and why, and the line "This is an evaluation aid, not investment advice."
 
 Heading format:
 - The doc title is not a heading.
