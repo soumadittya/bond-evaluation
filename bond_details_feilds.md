@@ -24,3 +24,4 @@
 22. Minimum investment
 23. Tax status
 24. Evaluation date
+25. Listed or Not Listed (if listed print the listing name)
