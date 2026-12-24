@@ -29,9 +29,10 @@
 ## C. Previous Bond Details
 
 - **C.1** When did the company first issue a bond?
-- **C.2** Has any bond of this company matured? Give 1 or 2 examples of repaid bonds. If yes, how many have matured, and were they repaid on time?
-- **C.3** How did the company's older bonds trade before maturity?
-- **C.4** In general, is the principal amount paid all at once at maturity or in parts?
+- **C.2** Has any bond of this company matured (private and public both) ? Give 1 or 2 examples of repaid bonds of (both private and public bonds). If yes, how many public bonds have matured, and were they repaid on time?
+- **C.3** How did the company's older bonds trade before maturity ?
+- **C.4** In general, is the principal amount paid all at once at maturity or in parts (both private and public bonds)?
+- **C.5** Is there any private or public bond, which was supposed to be paid at once but was paid in instalments ?
 
 ## D. Company Performance Details
 
