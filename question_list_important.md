@@ -25,10 +25,12 @@
 - **B.2** Who is buying this bond?
 - **B.3** Comment on the repayment schedule of the target bond.
 - **B.4** Is the principal amount of the target bond paid all at once at maturity or in parts?
+- **B.5** What are the risk for investors who is investing in the company in general ?
+- **B.6** What are risk involved for investors who are investing in this particular bond ?
 
 ## C. Previous Bond Details
 
-- **C.1** When did the company first issue a bond?
+- **C.1** When did the company first issue a bond (comment on public and private bonds separately)?
 - **C.2** Has any bond of this company matured (private and public both) ? Give 1 or 2 examples of repaid bonds of (both private and public bonds). If yes, how many public bonds have matured, and were they repaid on time?
 - **C.3** How did the company's older bonds trade before maturity ?
 - **C.4** In general, is the principal amount paid all at once at maturity or in parts (both private and public bonds)?
