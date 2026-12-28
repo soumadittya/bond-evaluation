@@ -25,8 +25,8 @@
 - **B.2** Who is buying this bond?
 - **B.3** Comment on the repayment schedule of the target bond.
 - **B.4** Is the principal amount of the target bond paid all at once at maturity or in parts?
-- **B.5** What are the risk for investors who is investing in the company in general ?
-- **B.6** What are risk involved for investors who are investing in this particular bond ?
+- **B.5** What are the risk for investors who is investing in the company in general (this particular question has to be answered in a detailed manner) ?
+- **B.6** What are risk involved for investors who are investing in this particular bond (this particular question has to be answered in a detailed manner)?
 
 ## C. Previous Bond Details
 
