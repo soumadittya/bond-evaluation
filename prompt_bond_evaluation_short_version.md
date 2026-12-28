@@ -77,9 +77,15 @@ Put this table right after the basic bond information table, under the heading "
 - Use the question file's headings exactly: its top heading as a level-1 heading, then each section heading (A., B., C. and so on) as a level-2 heading, in the same order.
 - Under each section, answer every question in order. Start with the question number and text in bold, exactly as in the file, including sub-questions (for example A.8.1).
 - **Length:** aim for 7 to 8 short bullet points, one sentence each. Use fewer for a simple fact, such as a date or a name, and more for a hard question.
+- If a question itself asks for a length or level of detail (for example "answer in a detailed manner"), follow the question instead of the default length.
 - If a question applies only in some case and that case does not hold (for example, A.8's sub-questions when there is no parent company), write "Not applicable" and the reason in one line.
 - If two questions overlap, answer both; keep the second answer short.
 - If you could not find something, write "Not found" and list the places you checked. "Not found" never means "No".
+- **Public and private bonds:** when a question asks about public and private bonds separately, use these meanings:
+  - A public issue is offered to retail investors through a prospectus.
+  - A private placement is sold to selected investors through a Key Information Document or Information Memorandum. It can still be listed on an exchange, so "listed" does not mean "public".
+- **The company's past bonds:** to find all of them, including those already repaid, check NSDL's ISIN search or SEBI's Bond Central (every ISIN the issuer has issued, with its status), the list of rated instruments in the rating agencies' reports (repaid bonds often appear there as withdrawn ratings), and the issuer's exchange filings on interest and principal payments. To see whether a bond that was due to be repaid in one go was actually paid in parts, compare its original redemption terms in its offer document with those payment filings.
+- **Risk questions:** for questions about the risks of investing in the company or in this bond, start with the risk factors section of the offer document and the weaknesses and downgrade triggers in the rating reports. Then add the risks you found while answering the other questions.
 - Under every answer, list its sources in this layout:
 
   **Sources:**
