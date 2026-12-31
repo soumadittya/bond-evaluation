@@ -35,6 +35,7 @@
 - **C.3** How did the company's older bonds trade before maturity ?
 - **C.4** In general, is the principal amount paid all at once at maturity or in parts (both private and public bonds)?
 - **C.5** Is there any private or public bond, which was supposed to be paid at once but was paid in instalments ?
+- **C.6** Has any private or public bond defaulted ? 
 
 ## D. Company Performance Details
 
